@@ -1,0 +1,27 @@
+{
+  "since": "2025-08-01",
+  "reprocess": false,
+  "processed_dates_this_run": [],
+  "skipped_dates_this_run": [
+    "2025-08-01",
+    "2025-08-02",
+    "2025-08-03",
+    "2025-08-04",
+    "2025-08-05",
+    "2025-08-06",
+    "2025-08-07",
+    "2025-08-08",
+    "2025-08-09",
+    "2025-08-10"
+  ],
+  "metrics": {
+    "orders_input": 50,
+    "orders_after_dedupe": 0,
+    "duplicates_removed": 0,
+    "fact_rows": 0,
+    "rejected_rows": 0,
+    "dimension_source": "not_loaded",
+    "processed_dates_count": 0,
+    "skipped_dates_count": 10
+  }
+}
